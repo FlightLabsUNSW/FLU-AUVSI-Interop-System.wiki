@@ -1,4 +1,4 @@
-Welcome to the FLU AUVSI Interop System 2019 guide. This guide will step through the software installation, explanation of the provided code, and how the system will be set up for the competition. 
+Welcome to the FLU AUVSI Interop System 2019 guide. This guide will step through the software installation, explanation of the provided code, and how the system will be set up for the competition. To begin, **read the following sections**, and then proceed to the [Ground Station Software Setup](https://github.com/FlightLabsUNSW/FLU-AUVSI-Interop-System/wiki/Ground-Station-Software-Setup) page.
 
 ## AUVSI SUAS Interoperability System
 The AUVSI SUAS Interoperability (Interop) System consists of two main parts: 
