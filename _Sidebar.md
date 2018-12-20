@@ -1,0 +1,2 @@
+* [Home](https://github.com/FlightLabsUNSW/FLU-AUVSI-Interop-System/wiki)
+* [Ground Station Software Setup](https://github.com/FlightLabsUNSW/FLU-AUVSI-Interop-System/wiki/Ground-Station-Software-Setup)
