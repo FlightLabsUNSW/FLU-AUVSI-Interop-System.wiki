@@ -16,11 +16,27 @@ Installing programs on Windows is extremely easy, just head to the link below, d
 
 I’d recommend using Windows PowerShell, and run the suggested code to get the version and send a ‘hello world’ string to verify that Docker is working properly. If you encounter any problems, there is a whole lot of documentation at the following link, or if all else fails, google the error!
 [https://docs.docker.com/docker-for-windows/](https://docs.docker.com/docker-for-windows/)
+
+### MAVProxy for Windows
+Follow the setup instructions for Windows systems at the following link:
+[http://ardupilot.github.io/MAVProxy/html/getting_started/download_and_installation.html](http://ardupilot.github.io/MAVProxy/html/getting_started/download_and_installation.html)
+
+If not already installed, Python 2.7 will also be required for MAVProxy to function properly, and as such, the download link can be found at the following link:
+[https://www.python.org/downloads/release/python-2715/](https://www.python.org/downloads/release/python-2715/)
+
+Once running, enter the following couple of lines of code:
+
+`cd C:\Program Files (x86)\MAVProxy`
+
+`mavproxy.exe --console --map`
+
 
+This will open up a console and map of MAVProxy, which will verify that the installation is running correctly. If there is no telemetry connected, it will still run, however nothing will show up.
+
 # Ubuntu 18.04 Virtual Machine (VM)
 This section outlines the software required for running a Virtual Machine on a Windows OS. This will allow for the flexibility of running Ubuntu and Windows functions simultaneously on a single device. Be aware that running both will be slower than using two separate devices, but will save significant space. At least 8GB of RAM and 256GB HDD are required - the more the better.
 
-The Ubuntu VM will be responsible for transmitting the telemetry data from the UAV to the Ground Station software (i.e. Mission Planner), using Docker and MAVProxy.
+The Ubuntu VM will be responsible for transmitting the telemetry data from the UAV to the Ground Station software (i.e. Mission Planner), using Docker.
 
 ### Virtual Machine Setup (for Ubuntu 18.04) using Hyper-V
 Follow the steps outlined in the following link:
@@ -36,9 +52,3 @@ Open a terminal in the Ubuntu VM, and follow the steps outlined in the link belo
 
 You may need to use ‘sudo docker’ and not just ‘docker’ to run docker commands - it is always easier to use sudo (basically runs it as an admin).
 Use the ‘sudo docker --version’ command to verify that Docker has been installed correctly. After doing so, Docker can be used within any terminal.
-
-### MAVProxy for Linux
-Follow the setup instructions for Linux (Debian-based) systems at the following link:
-[http://ardupilot.github.io/MAVProxy/html/getting_started/download_and_installation.html](http://ardupilot.github.io/MAVProxy/html/getting_started/download_and_installation.html)
-
-The few lines of code will install all the relevant Python 2.7 codes and repos, as well as MAVProxy. I have never had to run the last two lines of code provided, but if you run into any issues, I would suggest running them and restarting the system. The above link also contains a massive guide to MAVProxy, which will be referenced in the Interop System Setup.
