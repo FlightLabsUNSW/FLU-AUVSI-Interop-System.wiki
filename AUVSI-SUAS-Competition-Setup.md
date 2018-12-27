@@ -7,7 +7,7 @@ Before the competition flights, the judges will make the interop router/system a
 1. Empty all archive/mission data files and folders
 1. Put a dummy json and jpg file in the Plane Data folder
 
-* []
+- [ ] This is a non-completed item.
 
 ## Setup-Time
 
