@@ -1,10 +1,5 @@
-This page details the setup of FLU's Interoperability System Setup at the AUVSI SUAS Competition and the checklists that should be completed prior to starting the mission.
-
-Links to checklists:
-* Setup Time
-* Pre-Setup
-* During Flight
-* Post-Flight
+This page details the setup of FLU's Interoperability System Setup at the AUVSI SUAS Competition and the checklists that should be completed prior to starting the mission. The checklists can be accessed at the following link:
+[FLU Interop/GS Checklists](https://docs.google.com/document/d/1LDcemANtu9jkv6c03Dhw38yviZuSDLDrhT1IcyoNi-s/edit?usp=sharing)
 
 ## Pre-Setup
 Before the competition, once arrived in the US, a full system test should be carried out to ensure that all features are working and nothing has been broken during the flight. It is recommended that two routers are taken with the team, to allow for any unexpected breakages as well as making the full test much easier.
