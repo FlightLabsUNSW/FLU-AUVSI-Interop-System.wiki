@@ -5,4 +5,4 @@
 
 ![](https://flightlabs.com.au/wp-content/uploads/2019/02/Cube-Pilot-300x48.png)
 
-![](https://github.com/ArduPilot/ardupilot_wiki/blob/master/logos/ardupilot_logo.p
+![](https://github.com/ArduPilot/ardupilot_wiki/blob/master/logos/ardupilot_logo.png)
